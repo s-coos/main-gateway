@@ -1,0 +1,12 @@
+{
+  "name": "@this-project/main-gateway",
+  "scripts": {
+    "build": "tsc",
+    "test": "echo 'No tests'",
+    "start": "node --env-file=.env dist/index.js"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.3",
+    "typescript": "^5.9.2"
+  }
+}
